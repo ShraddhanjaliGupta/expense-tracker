@@ -1,0 +1,52 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    padding: 7px;
+}
+
+input {
+    width: 150px;
+}
+
+button {
+    cursor: pointer;
+}
+
+#expenseList {
+    padding-left: 20px;
+}
+
+#expenseList li {
+    margin-bottom: 10px;
+}
+
+.delete-btn {
+    margin-left: 8px;
+}
+
+.edit-btn {
+    margin-left: 5px;
+}
